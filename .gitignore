@@ -1,0 +1,17 @@
+# CDK
+cdk/node_modules/
+cdk/cdk.out/
+
+# Lambda ビルド成果物
+lambda/*/dist/
+
+# Go
+lambda/*/*.test
+
+# AWS
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
